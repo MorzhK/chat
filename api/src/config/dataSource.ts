@@ -1,6 +1,7 @@
 import {DataSource, DataSourceOptions} from "typeorm";
 import {User} from "../entities/user.entity";
 import {SeederOptions} from "typeorm-extension";
+import {Message} from "../entities/message.entity";
 
 
 const options: DataSourceOptions & SeederOptions = {
@@ -12,7 +13,7 @@ const options: DataSourceOptions & SeederOptions = {
     database: "Messenger",
     synchronize: false,
     logging: true,
-    entities: [User],
+    entities: [User, Message],
 
 }
 export const appDataSource = new DataSource(options);

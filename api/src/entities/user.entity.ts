@@ -1,7 +1,7 @@
 import {BeforeInsert, Column, Entity, PrimaryGeneratedColumn, Unique} from "typeorm";
 import bcrypt from "bcrypt";
 
-@Entity('users')
+@Entity('User')
 @Unique(['username'])
 export class User {
     @PrimaryGeneratedColumn()
