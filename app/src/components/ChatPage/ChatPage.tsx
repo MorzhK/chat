@@ -66,7 +66,7 @@ const ChatPage = () => {
                                             description={msg.text}
                                         />
                                         <div style={{fontSize: 12}}>
-                                            {new Date(msg.createdAt).toLocaleTimeString()}
+                                            {new Date(msg.createdAt).toLocaleString()}
                                         </div>
                                     </List.Item>
                                 )}
